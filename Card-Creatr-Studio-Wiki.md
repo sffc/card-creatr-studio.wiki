@@ -1,8 +1,11 @@
 Need help on Card Creatr Studio? You've come to the right place.
 
-## Frequently Asked Questions
+## Knowledge Base
 
-Check if your question is answered in [Frequently Asked Questions](https://github.com/sffc/card-creatr-studio/wiki/Frequently-Asked-Questions).
+Your question may already be answered in one of our resources:
+
+1. [Frequently Asked Questions](https://github.com/sffc/card-creatr-studio/wiki/Frequently-Asked-Questions)
+2. [Card Creatr Studio Blog](https://cardcreatr.sffc.xyz/blog/)
 
 ## Sending Feedback
 
